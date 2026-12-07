@@ -8,3 +8,4 @@ Format: Date - Folder - What I fixed - Commit - Live OK / Error
 7 Dec 2026 - ~/savatech-kenya - Fix GitHub login - set credential.helper store, revoked old ghp_ token, new token saved - DONE
 
 --- ADD NEW LINES BELOW, 2 lines per fix ---
+8 Dec 2026 - ~/savatech-kenya - Fix logo - added logo to top - LIVE OK
