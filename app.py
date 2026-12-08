@@ -18,8 +18,7 @@ def home():
     </style></head><body>
 
     <div class="hero">
-    <h1>SavaTech Kenya</h1>
-    <p>We Build Websites for Small Businesses | Proudly Built in Kenya</p>
+        <img src="/static/header.png" style="width:100%;max-width:900px;display:block;margin:0 auto;border-radius:0 0 18px 18px" alt="We Build Websites + M-Pesa for Kenyan Businesses">
     <a class="btn" href="https://wa.me/254103028794">Chat Us on WhatsApp</a>
     </div>
 
