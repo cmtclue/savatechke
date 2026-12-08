@@ -18,7 +18,7 @@ def home():
     </style></head><body>
 
     <div class="hero">
-        <img src="/static/header.png" style="width:100%;max-width:900px;display:block;margin:0 auto;border-radius:0 0 18px 18px" alt="We Build Websites + M-Pesa for Kenyan Businesses">
+        <a href="https://wa.me/254103028794"><img src="/static/header.png" style="width:100%;max-width:900px;display:block;margin:0 auto;border-radius:0 0 18px 18px" alt="We Build Websites + M-Pesa for Kenyan Businesses"></a>
     <a class="btn" href="https://wa.me/254103028794">Chat Us on WhatsApp</a>
     </div>
 
